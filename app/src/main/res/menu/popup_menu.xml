@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/popup_sort_az"
+        android:title="Сортувати A-Z" />
+    <item
+        android:id="@+id/popup_sort_za"
+        android:title="Сортувати Z-A" />
+    <item
+        android:id="@+id/popup_sort_date"
+        android:title="Сортувати за датою" />
+    <item
+        android:id="@+id/popup_sort_size"
+        android:title="Сортувати за розміром" />
+    <item
+        android:id="@+id/popup_sort_default"
+        android:title="За замовчуванням" />
+</menu>

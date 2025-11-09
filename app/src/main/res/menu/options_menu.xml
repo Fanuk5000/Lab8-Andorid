@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/opt_save"
+        android:title="Зберегти"
+        android:icon="@drawable/ic_save"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/opt_share"
+        android:title="Поділитися"
+        android:icon="@drawable/ic_share"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/opt_delete"
+        android:title="Видалити"
+        android:icon="@drawable/ic_delete"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/opt_sort"
+        android:title="Сортувати"
+        android:icon="@drawable/ic_sort"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/opt_settings"
+        android:title="Налаштування"
+        android:icon="@drawable/ic_settings"
+        app:showAsAction="never" />
+</menu>
