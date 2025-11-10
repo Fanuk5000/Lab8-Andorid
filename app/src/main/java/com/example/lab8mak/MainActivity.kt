@@ -1,4 +1,4 @@
-package com.example.lab8mak // Замініть на ваш пакет
+package com.example.lab8mak
 
 import android.graphics.Color
 import android.os.Bundle
